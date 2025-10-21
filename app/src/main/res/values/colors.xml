@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2b8af0</color>
+    <color name="primaryForeground">#FFF</color>
+    <color name="card">#FFF</color>
+    <color name="background">#E9E8E8</color>
+</resources>
